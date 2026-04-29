@@ -1,0 +1,167 @@
+:root {
+  /*
+   * Carry Less Color Palette
+   * Inspired by: Ocean depths, sky gradients, and premium travel
+   * A harmonious blend of deep blues, soft teals, and warm accents
+   */
+
+  /* Primary - Deep Ocean Blue: Trust, professionalism, reliability */
+  --primary: #1E3A5F;
+  --primary-dark: #0F2744;
+  --primary-light: #3D5A80;
+
+  /* Secondary - Coastal Teal: Fresh, modern, travel-friendly */
+  --secondary: #00B4A6;
+  --secondary-dark: #008F82;
+  --secondary-light: #2DD4BF;
+
+  /* Accent - Sunset Coral: Warmth, energy, call-to-action */
+  --accent: #E07A5F;
+  --accent-dark: #C96348;
+  --accent-light: #F4A48A;
+
+  /* Highlight - Golden Sand: Premium feel, highlights */
+  --highlight: #F2CC8F;
+  --highlight-light: #F9E5C7;
+
+  /* Neutrals - Clean & Modern */
+  --white: #FFFFFF;
+  --off-white: #FAFBFC;
+  --gray-50: #F8F9FA;
+  --gray-100: #F1F3F5;
+  --gray-200: #E9ECEF;
+  --gray-300: #DEE2E6;
+  --gray-400: #CED4DA;
+  --gray-500: #ADB5BD;
+  --gray-600: #6C757D;
+  --gray-700: #495057;
+  --gray-800: #343A40;
+  --gray-900: #212529;
+
+  /* Semantic Colors */
+  --success: #2ECC71;
+  --success-dark: #27AE60;
+  --warning: #F39C12;
+  --warning-light: #F5B041;
+  --error: #E74C3C;
+  --error-dark: #C0392B;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  /* Spacing */
+  --header-height: 80px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Shadows - Softer, more elegant */
+  --shadow-sm: 0 1px 3px rgba(30, 58, 95, 0.08);
+  --shadow-md: 0 4px 12px rgba(30, 58, 95, 0.12);
+  --shadow-lg: 0 8px 24px rgba(30, 58, 95, 0.16);
+  --shadow-xl: 0 16px 48px rgba(30, 58, 95, 0.2);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  --gradient-hero: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--secondary-dark) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--gray-800);
+  background: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* Utility Classes */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+}
+
+.section {
+  padding: 100px 0;
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-400);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-500);
+}
